@@ -9,7 +9,7 @@ pages = [
 pg = st.navigation(
     pages,
     position="sidebar",
-    expnaded=True
+    expanded=True
 )
 
 pg.run()
